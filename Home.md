@@ -8,4 +8,5 @@ Sources:-
 * [Techniques improving Neural Networks](http://neuralnetworksanddeeplearning.com/chap3.html)
 * [Error Handing in LUA](http://www.tutorialspoint.com/lua/lua_error_handling.htm)
 * [iTorch](https://github.com/facebook/iTorch)
+* [Spell check feature](https://github.com/pakozm/lua-spell-correct)
 * [Sample Code](http://rnduja.github.io/2015/10/13/torch-mnist/)
